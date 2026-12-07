@@ -1,6 +1,16 @@
 {
   "projects": [
     {
+      "Contract_Typ": "Fixed Price",
+      "Project_Status": "In Progress",
+      "Original_Contract_Value": "2573723.86",
+      "ID": "3466911000000314003",
+      "Project_Name": "Southwire North Campus",
+      "System_Size": "4476",
+      "Project_Typ": "Hybrid",
+      "Start_Date": "06-Feb-2025"
+    },
+    {
       "Contract_Typ": "Milestone- Based",
       "Project_Status": "Prospect",
       "Original_Contract_Value": "15000000.00",
@@ -72,6 +82,86 @@
     }
   ],
   "milestones": [
+    {
+      "Status": "Not Started",
+      "Payment_Triggered": "No",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Milestone_Name": "Milestone - Closeout",
+      "Planned_End_Date": "25-May-2025",
+      "Actual_End_Date": "",
+      "Phase": "Closeout",
+      "Planned_Start_Date": "21-May-2025",
+      "Payment_Amount": "",
+      "ID": "3466911000000314013"
+    },
+    {
+      "Status": "Not Started",
+      "Payment_Triggered": "No",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Milestone_Name": "Milestone - Construction",
+      "Planned_End_Date": "11-May-2025",
+      "Actual_End_Date": "",
+      "Phase": "Construction",
+      "Planned_Start_Date": "06-May-2025",
+      "Payment_Amount": "",
+      "ID": "3466911000000314011"
+    },
+    {
+      "Status": "Not Started",
+      "Payment_Triggered": "No",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Milestone_Name": "Milestone - Procurement",
+      "Planned_End_Date": "23-Apr-2025",
+      "Actual_End_Date": "",
+      "Phase": "Procurement",
+      "Planned_Start_Date": "18-Apr-2025",
+      "Payment_Amount": "",
+      "ID": "3466911000000314009"
+    },
+    {
+      "Status": "Not Started",
+      "Payment_Triggered": "No",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Milestone_Name": "Milestone - Engineering",
+      "Planned_End_Date": "08-Apr-2025",
+      "Actual_End_Date": "",
+      "Phase": "Engineering",
+      "Planned_Start_Date": "03-Apr-2025",
+      "Payment_Amount": "",
+      "ID": "3466911000000314007"
+    },
+    {
+      "Status": "Not Started",
+      "Payment_Triggered": "No",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Milestone_Name": "Milestone - Planning",
+      "Planned_End_Date": "22-Feb-2025",
+      "Actual_End_Date": "",
+      "Phase": "Planning",
+      "Planned_Start_Date": "17-Feb-2025",
+      "Payment_Amount": "",
+      "ID": "3466911000000314005"
+    },
     {
       "Status": "Not Started",
       "Payment_Triggered": "No",
@@ -314,6 +404,646 @@
     }
   ],
   "tasks": [
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "21-May-2025",
+      "Planned_Start_Date": "11-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Closeout",
+        "ID": "3466911000000314013",
+        "zc_display_value": "Milestone - Closeout"
+      },
+      "Priority": "",
+      "ID": "3466911000000314077",
+      "Task_Name": "Deliver Closeout Package"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "21-May-2025",
+      "Planned_Start_Date": "11-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Closeout",
+        "ID": "3466911000000314013",
+        "zc_display_value": "Milestone - Closeout"
+      },
+      "Priority": "",
+      "ID": "3466911000000314075",
+      "Task_Name": "Customer Training"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "16-May-2025",
+      "Planned_Start_Date": "11-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Closeout",
+        "ID": "3466911000000314013",
+        "zc_display_value": "Milestone - Closeout"
+      },
+      "Priority": "",
+      "ID": "3466911000000314073",
+      "Task_Name": "Final Walk Through"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-May-2025",
+      "Planned_Start_Date": "11-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Closeout",
+        "ID": "3466911000000314013",
+        "zc_display_value": "Milestone - Closeout"
+      },
+      "Priority": "",
+      "ID": "3466911000000314071",
+      "Task_Name": "Notify Utility of Completion"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "16-May-2025",
+      "Planned_Start_Date": "11-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Closeout",
+        "ID": "3466911000000314013",
+        "zc_display_value": "Milestone - Closeout"
+      },
+      "Priority": "",
+      "ID": "3466911000000314069",
+      "Task_Name": "Inspection"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "11-May-2025",
+      "Planned_Start_Date": "08-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314067",
+      "Task_Name": "QC/ Testing"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "08-May-2025",
+      "Planned_Start_Date": "06-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314065",
+      "Task_Name": "Labeling"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "10-May-2025",
+      "Planned_Start_Date": "08-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314063",
+      "Task_Name": "Commission System"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "08-May-2025",
+      "Planned_Start_Date": "06-May-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314061",
+      "Task_Name": "Monitoring Install"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "11-May-2025",
+      "Planned_Start_Date": "21-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314059",
+      "Task_Name": "AC Installation"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "06-May-2025",
+      "Planned_Start_Date": "21-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314057",
+      "Task_Name": "DC Installation"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "21-Apr-2025",
+      "Planned_Start_Date": "20-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314055",
+      "Task_Name": "AC Mobilization"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "21-Apr-2025",
+      "Planned_Start_Date": "20-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314053",
+      "Task_Name": "DC Mobilization"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "20-Apr-2025",
+      "Planned_Start_Date": "19-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Construction",
+        "ID": "3466911000000314011",
+        "zc_display_value": "Milestone - Construction"
+      },
+      "Priority": "",
+      "ID": "3466911000000314051",
+      "Task_Name": "Precon Meeting"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "18-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314049",
+      "Task_Name": "Battery System"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "18-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314047",
+      "Task_Name": "BOS"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314045",
+      "Task_Name": "AC Materials"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314043",
+      "Task_Name": "Monitoring"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314041",
+      "Task_Name": "Inverters"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314039",
+      "Task_Name": "Racking"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Apr-2025",
+      "Planned_Start_Date": "08-Apr-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Procurement",
+        "ID": "3466911000000314009",
+        "zc_display_value": "Milestone - Procurement"
+      },
+      "Priority": "",
+      "ID": "3466911000000314037",
+      "Task_Name": "Modules"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "03-Apr-2025",
+      "Planned_Start_Date": "29-Mar-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314035",
+      "Task_Name": "Submit Permit"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "14-Mar-2025",
+      "Planned_Start_Date": "09-Mar-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314033",
+      "Task_Name": "Submit Interconnection"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "29-Mar-2025",
+      "Planned_Start_Date": "19-Mar-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314031",
+      "Task_Name": "90% IFC"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "19-Mar-2025",
+      "Planned_Start_Date": "09-Mar-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314029",
+      "Task_Name": "60% Design"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "09-Mar-2025",
+      "Planned_Start_Date": "27-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314027",
+      "Task_Name": "30% Design"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "27-Feb-2025",
+      "Planned_Start_Date": "22-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314025",
+      "Task_Name": "Survey - Land and/or Rooftop"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "27-Feb-2025",
+      "Planned_Start_Date": "22-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Engineering",
+        "ID": "3466911000000314007",
+        "zc_display_value": "Milestone - Engineering"
+      },
+      "Priority": "",
+      "ID": "3466911000000314023",
+      "Task_Name": "Schedule Services"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "17-Feb-2025",
+      "Planned_Start_Date": "10-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Planning",
+        "ID": "3466911000000314005",
+        "zc_display_value": "Milestone - Planning"
+      },
+      "Priority": "",
+      "ID": "3466911000000314021",
+      "Task_Name": "Pre-Engineering"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "10-Feb-2025",
+      "Planned_Start_Date": "08-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Planning",
+        "ID": "3466911000000314005",
+        "zc_display_value": "Milestone - Planning"
+      },
+      "Priority": "",
+      "ID": "3466911000000314019",
+      "Task_Name": "Permit Application"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "13-Feb-2025",
+      "Planned_Start_Date": "08-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Planning",
+        "ID": "3466911000000314005",
+        "zc_display_value": "Milestone - Planning"
+      },
+      "Priority": "",
+      "ID": "3466911000000314017",
+      "Task_Name": "Site Survey"
+    },
+    {
+      "Status": "Not Started",
+      "Actual_Completion_Date": "",
+      "Project": {
+        "Project_Name": "Southwire North Campus",
+        "ID": "3466911000000314003",
+        "zc_display_value": "Southwire North Campus"
+      },
+      "Assigned_To": "",
+      "Planned_End_Date": "08-Feb-2025",
+      "Planned_Start_Date": "06-Feb-2025",
+      "Milestone": {
+        "Milestone_Name": "Milestone - Planning",
+        "ID": "3466911000000314005",
+        "zc_display_value": "Milestone - Planning"
+      },
+      "Priority": "",
+      "ID": "3466911000000314015",
+      "Task_Name": "Project Handoff/ Kickoff Meeting"
+    },
     {
       "Status": "Not Started",
       "Actual_Completion_Date": "",
@@ -1695,5 +2425,5 @@
       "Task_Name": "Task 1"
     }
   ],
-  "updated_at": "2026-12-07T09:21:50.842190Z"
+  "updated_at": "2026-12-07T23:31:02.398962Z"
 }
